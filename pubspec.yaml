@@ -1,0 +1,40 @@
+name: gpt_image_studio
+description: "Material 3 风格的 GPT Image 生图与图像编辑 Android 应用"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 中文本地化（Material 组件内置文案）
+  flutter_localizations:
+    sdk: flutter
+
+  # 网络请求（含 multipart / SSE 流式响应）
+  http: ^1.6.0
+  http_parser: ^4.0.2
+
+  # 选择图片（相册 / 文件）
+  image_picker: ^1.2.4
+
+  # 本地持久化与文件路径
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.6
+  path: ^1.9.1
+
+  # 保存结果到系统相册
+  gal: ^2.3.3
+
+  # Material Design 3 官方 Material Symbols 图标库（4264 个图标，无 emoji）
+  material_symbols_icons: ^4.2960.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

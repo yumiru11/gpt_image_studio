@@ -1,0 +1,20 @@
+# 工程静态分析配置：以编译期错误为核心，辅以一组无歧义的基础 lint 规则。
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "build/**"
+    - "android/**"
+  errors:
+    missing_required_param: error
+    missing_return: error
+
+linter:
+  rules:
+    - avoid_empty_else
+    - await_only_futures
+    - camel_case_types
+    - empty_catches
+    - no_duplicate_case_values
+    - unrelated_type_equality_checks
+    - valid_regexps
